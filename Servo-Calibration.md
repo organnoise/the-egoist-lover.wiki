@@ -36,4 +36,8 @@ Use the **Build Animation** card to test animations you're still working on — 
 
 The servo diagram shows the permitted range as an orange shaded zone. Areas outside the min/max limits are highlighted — if you try to drag into them, the arm stops at the boundary.
 
-If all animations are staying within the permitted range, no orange zone will appear.
+![Servo widget showing orange restricted zone on the left where min angle is set to 40°](servo-widget-restricted-zone.png)
+
+In the example above, the minimum angle is set to 40°. The orange wedge covers 0°–40° — the arm cannot be dragged into that area and no animation will move the servo there.
+
+If min is 0° and max is 180° (full range, no restriction), no orange zone appears.
