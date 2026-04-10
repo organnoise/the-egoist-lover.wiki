@@ -80,6 +80,8 @@ Each card in the Animation Library has an edit button (pencil icon) and a delete
 
 ![Animation Library showing all animations with their zone tags and action buttons](animation-library.png)
 
+![Playing an animation from the library — progress bar shows playback](play-animation.gif)
+
 ---
 
 ## JSON Editor
