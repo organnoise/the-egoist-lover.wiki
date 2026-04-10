@@ -6,6 +6,20 @@ Hit **Apply Settings** after making any changes — they take effect immediately
 
 ---
 
+## Navigation bar
+
+The nav bar is visible on every page and gives you quick access to the two main system controls.
+
+![Navigation bar cycling through its different states](navbar-states.gif)
+
+| Control | What it does |
+|---|---|
+| **Pause Tracking System** | Stops presence detection so you can work on animations or adjust the servo without the system reacting to people in the space. The servo finishes its current animation first. Click **Resume Tracking System** to restart. |
+| **Disable Servo** | Stops the servo from physically moving — animations still run internally so the system state is preserved. Useful for silencing the mechanism without interrupting the logic. Click **Enable Servo** to restore movement. |
+| **● dot** (top right) | WebSocket connection indicator. Green means the page is live-connected to the device. Red means the connection dropped — the page will reconnect automatically. |
+
+---
+
 ## Status panel
 
 | Field | What it means |
