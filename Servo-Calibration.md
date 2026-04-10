@@ -6,6 +6,8 @@ Before running animations, set the **min and max angle** on the Dashboard to mat
 
 The default minimum is **40°** because the mechanism doesn't function correctly below that angle. Adjust to suit your specific build.
 
+![Servo Limits settings showing min angle of 40° and max angle of 180°](dashboard-servo-limits.png)
+
 ---
 
 ## Testing servo movement

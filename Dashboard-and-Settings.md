@@ -69,3 +69,5 @@ These are sent directly to the mmWave radar sensor.
 A hard clamp on how far the servo can physically move. All animations and manual controls are restricted to this range — the servo will never move outside it regardless of what an animation asks for.
 
 Set these to match the mechanical constraints of the sculpture. The default minimum is 40° because the mechanism doesn't function correctly below that angle.
+
+![Servo Limits settings showing min angle of 40° and max angle of 180°](dashboard-servo-limits.png)
