@@ -73,7 +73,7 @@ Changes to the library are held in memory until you hit **Save & Reload** in the
 
 ## Editing and deleting animations
 
-![Playing an animation from the library — progress bar shows playback](play-animation.gif)
+<div align="center"><img src="play-animation.gif" width="100%"></div>
 
 Each card in the Animation Library has an edit button (pencil icon) and a delete button (bin icon).
 
@@ -81,8 +81,6 @@ Each card in the Animation Library has an edit button (pencil icon) and a delete
 - **Delete** — removes the animation from the library. You'll be asked to confirm. Hit Save & Reload to make it permanent.
 
 ![Animation Library showing all animations with their zone tags and action buttons](animation-library.png)
-
-
 
 ---
 
