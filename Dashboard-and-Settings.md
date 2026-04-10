@@ -74,7 +74,7 @@ All values are in milliseconds.
 
 ## Sensor Parameters
 
-These are sent directly to the mmWave radar sensor.
+These are sent directly to the mmWave radar sensor. In most setups you won't need to touch these — the defaults work well and the zone boundaries are the more practical way to tune detection behaviour.
 
 | Parameter | What it does |
 |---|---|
