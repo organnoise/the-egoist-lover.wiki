@@ -50,6 +50,8 @@ position, travel_ms, hold_ms
 ```
 This starts at 90°, holds for 200ms, moves to 60° over 150ms, holds 300ms, then returns to 90° over 150ms and holds 400ms.
 
+![Keyframe textarea showing three keyframes with the parsed frame list below](animation-build-test.png)
+
 ---
 
 ## Building an animation
@@ -65,6 +67,8 @@ Go to the **Animations** page and use the **Build Animation** card.
 
 Changes to the library are held in memory until you hit **Save & Reload** in the JSON Editor — that's when they're written to the device permanently.
 
+![Build Animation card showing servo diagram, keyframe input, playback controls, and JSON preview](animation-build-tool.png)
+
 ---
 
 ## Editing and deleting animations
@@ -74,8 +78,12 @@ Each card in the Animation Library has an edit button (pencil icon) and a delete
 - **Edit** — populates the Build Animation form with that animation's data. Saving with the same name overwrites it.
 - **Delete** — removes the animation from the library. You'll be asked to confirm. Hit Save & Reload to make it permanent.
 
+![Animation Library showing all animations with their zone tags and action buttons](animation-library.png)
+
 ---
 
 ## JSON Editor
 
 The raw JSON for all animations is visible and editable in the JSON Editor card. This is useful for bulk edits — copying animations, reordering, or changing zone assignments across multiple animations at once. The format is standard JSON and the editor will warn you if there are syntax errors before saving.
+
+![JSON Editor showing the full animation JSON with idle_animation key and Save & Reload button](animation-json-editor.png)

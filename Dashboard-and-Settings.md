@@ -38,6 +38,8 @@ The nav bar is visible on every page and gives you quick access to the two main 
 - **Retrigger** — person is still present after cooldown, waiting before playing again
 - **Test Mode** — manual control mode, presence detection is paused
 
+![Status panel showing ANIMATING state, presence YES 49cm, zone CLOSE, animation boogie](dashboard-status-panel.png)
+
 ---
 
 ## Zone Boundaries
@@ -52,6 +54,8 @@ The sensor's range is divided into three zones based on distance from the sculpt
 
 Anyone beyond the Far max is ignored entirely. Adjust these to match the physical space.
 
+![Zone Boundaries settings card](dashboard-zone-boundaries.png)
+
 ---
 
 ## Cooldowns
@@ -63,6 +67,8 @@ How long the system waits after an animation before it can trigger again. Each z
 - **Zone check timeout** — if presence is detected but no valid distance reading comes through within this time, the idle animation plays instead
 
 All values are in milliseconds.
+
+![Cooldowns settings card](dashboard-cooldowns.png)
 
 ---
 
@@ -76,6 +82,8 @@ These are sent directly to the mmWave radar sensor.
 | Max gate | How far the sensor looks for presence. Targets beyond this are ignored entirely. |
 | Absence delay | How many seconds after someone leaves before the sensor reports them as gone. Higher values prevent flickering if someone briefly steps out of range. |
 
+![Sensor Parameters settings card](dashboard-sensor-params.png)
+
 ---
 
 ## Servo Limits
@@ -85,3 +93,19 @@ A hard clamp on how far the servo can physically move. All animations and manual
 Set these to match the mechanical constraints of the sculpture. The default minimum is 40° because the mechanism doesn't function correctly below that angle.
 
 ![Servo Limits settings showing min angle of 40° and max angle of 180°](dashboard-servo-limits.png)
+
+---
+
+## Log
+
+The log panel sits at the bottom of every page. It records system events in real time — state transitions, zone detections, animations playing, cooldown ticks.
+
+Click the **LOG** bar to expand or collapse it. The number in brackets is the total message count.
+
+![Log bar collapsed, showing message count](dashboard-log-bar.png)
+
+When expanded, the latest messages appear at the bottom. Use the autoscroll button (↓) to keep the view pinned to the newest entry. Hit **Clear** to empty the log.
+
+![Log panel expanded showing state and cooldown messages](dashboard-log-open.png)
+
+![Log controls showing autoscroll and clear buttons](dashboard-log-controls.png)
