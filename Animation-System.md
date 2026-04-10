@@ -73,6 +73,8 @@ Changes to the library are held in memory until you hit **Save & Reload** in the
 
 ## Editing and deleting animations
 
+![Playing an animation from the library — progress bar shows playback](play-animation.gif)
+
 Each card in the Animation Library has an edit button (pencil icon) and a delete button (bin icon).
 
 - **Edit** — populates the Build Animation form with that animation's data. Saving with the same name overwrites it.
@@ -80,7 +82,7 @@ Each card in the Animation Library has an edit button (pencil icon) and a delete
 
 ![Animation Library showing all animations with their zone tags and action buttons](animation-library.png)
 
-![Playing an animation from the library — progress bar shows playback](play-animation.gif)
+
 
 ---
 
