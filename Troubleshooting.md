@@ -1,5 +1,11 @@
 # Troubleshooting
 
+## What does the coloured light on the Arduino mean?
+
+The built-in RGB LED shows the current system state. See the [Status LED](Hardware-Setup#status-led) section of the Hardware Setup page for a full colour reference.
+
+---
+
 ## The web interface isn't loading
 
 - Make sure you're connected to the **TheEgoistLover** WiFi network
