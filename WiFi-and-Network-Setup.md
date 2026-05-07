@@ -43,3 +43,4 @@ If that doesn't resolve on your network, check your router's connected devices l
 You can save more than one network. The device tries them in order at startup and connects to the first one that works. This is useful if the sculpture moves between venues.
 
 ![WiFi Networks card showing saved networks with remove buttons and an Add Network form](wifi-settings.png)
+*Examples of networks the system has memorized and will try to connect to on boot*
